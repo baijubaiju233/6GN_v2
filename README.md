@@ -1,6 +1,6 @@
 # 6GN
 
-This repository contains a small end-to-end pipeline for game review analysis. The project covers data collection and preprocessing, weak labeling for themes, theme-hit classification, and theme-level sentiment prediction.
+This repository contains a end-to-end pipeline for game review analysis. The project covers data collection and preprocessing, weak labeling for themes, theme-hit classification, and theme-level sentiment prediction.
 
 ## Overview
 
@@ -46,7 +46,7 @@ The first model predicts whether a review mentions each target theme. It is a mu
 - `optimization`
 - `story`
 
-See `[model1_theme_hit/README.md](/c:/Users/abc/Desktop/VS_ws/6GN/model1_theme_hit/README.md)` for details.
+See `[model1_theme_hit/README.md]` for details.
 
 ### 3. Model 2: Sentiment Analysis
 
