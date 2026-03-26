@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+model2_sentiment_analysis/artifacts/
+model2_sentiment_analysis/artifacts.zip
+data_processing/comment_crawling/results/merged_reviews.csv
+data_processing/comment_crawling/results/merged_reviews_shuffled.csv

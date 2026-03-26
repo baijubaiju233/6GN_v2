@@ -1,0 +1,28 @@
+{
+  "input_path": "C:\\Users\\abc\\Desktop\\VS_ws\\6GN-main\\steam_comment\\merged_reviews_shuffled.csv",
+  "output_dir": "C:\\Users\\abc\\Desktop\\VS_ws\\6GN-main\\preprocessing\\results",
+  "processed_chunks": 8,
+  "raw_rows_seen": 794659,
+  "cleaned_rows_written": 73847,
+  "outputs": {
+    "cleaned": "C:\\Users\\abc\\Desktop\\VS_ws\\6GN-main\\preprocessing\\results\\cleaned_reviews.csv",
+    "reduced": "C:\\Users\\abc\\Desktop\\VS_ws\\6GN-main\\preprocessing\\results\\reduced_reviews.csv",
+    "app_summary": "C:\\Users\\abc\\Desktop\\VS_ws\\6GN-main\\preprocessing\\results\\app_summary.csv"
+  },
+  "stats": {
+    "cleaned_rows": 73847,
+    "reduced_rows": 39473,
+    "app_count": 40
+  },
+  "preserved_raw_columns": [
+    "game_name",
+    "appid",
+    "recommended",
+    "review",
+    "votes_up",
+    "votes_funny",
+    "weighted_vote_score"
+  ],
+  "derived_columns": [],
+  "dedup_enabled": true
+}

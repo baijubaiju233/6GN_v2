@@ -1,0 +1,49 @@
+{
+  "input_path": "C:\\Users\\abc\\Desktop\\VS_ws\\6GN-main\\preprocessing\\results\\reduced_reviews.csv",
+  "model": "gpt-4.1-mini",
+  "batch_size": 40,
+  "rows_in_input": 39473,
+  "rows_in_long_output": 59759,
+  "total_batches": 987,
+  "completed_batches": 987,
+  "preserved_input_columns": [
+    "game_name",
+    "appid",
+    "recommended",
+    "review",
+    "votes_up",
+    "votes_funny",
+    "weighted_vote_score",
+    "_recommended_binary",
+    "_helpful_flag"
+  ],
+  "added_output_columns": [
+    "review_id",
+    "theme",
+    "theme_hit",
+    "sentiment",
+    "confidence",
+    "evidence"
+  ],
+  "themes": [
+    "optimization",
+    "story",
+    "art_music",
+    "gameplay",
+    "emotional_value",
+    "innovation"
+  ],
+  "theme_definitions": {
+    "optimization": "Performance, fps drops, stutter, lag, crashes, bugs, loading speed, server stability, compatibility, technical quality.",
+    "story": "Narrative, plot, ending, pacing, dialogue, characters, writing, worldbuilding, storytelling quality.",
+    "art_music": "Graphics, art style, visuals, animation, soundtrack, music, sound design, voice acting, audiovisual presentation.",
+    "gameplay": "Combat, controls, mechanics, core loop, level design, balance, challenge, systems, game feel, replayable mechanics.",
+    "emotional_value": "Fun, excitement, immersion, satisfaction, comfort, attachment, tension, emotional payoff, memorable feelings during play.",
+    "innovation": "Fresh ideas, novelty, unique design, unusual mechanics, creative direction, originality compared with other games."
+  },
+  "sentiment_definition": {
+    "-1": "negative on the theme",
+    "0": "neutral, mixed, or unclear on the theme",
+    "1": "positive on the theme"
+  }
+}
